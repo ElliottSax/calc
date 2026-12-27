@@ -20,7 +20,7 @@ export default function RobinhoodPage() {
           <p className="text-xl text-gray-600 mb-6">
             The easiest way to start investing. Clean mobile-first design with $0 commissions and fractional shares.
           </p>
-          <Button size="lg" className="bg-green-600">Open Robinhood Account - Free Stock →</Button>
+          <Button size="lg" className="bg-green-600">Open Robinhood Account →</Button>
         </div>
         <div className="prose dark:prose-invert max-w-none">
           <h2>Investing Made Simple</h2>

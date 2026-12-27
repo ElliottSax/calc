@@ -32,7 +32,6 @@ const AFFILIATE_BROKERS: AffiliateBroker[] = [
     pros: ['Excellent customer service', 'Comprehensive research', 'No account minimums', 'Free DRIP'],
     cons: ['Higher margin rates', 'Limited cryptocurrency options'],
     bestFor: 'Long-term dividend investors',
-    promotions: 'Get $100 when you open and fund an account',
     lastUpdated: new Date().toISOString(),
   },
   {
@@ -48,7 +47,6 @@ const AFFILIATE_BROKERS: AffiliateBroker[] = [
     pros: ['Industry-low expense ratios', 'Excellent retirement planning', 'Strong dividend ETFs'],
     cons: ['$3,000 minimum for most funds', 'Limited trading tools'],
     bestFor: 'Buy-and-hold dividend investors',
-    promotions: '$150 bonus for new accounts over $10,000',
     lastUpdated: new Date().toISOString(),
   },
   {
@@ -64,7 +62,6 @@ const AFFILIATE_BROKERS: AffiliateBroker[] = [
     pros: ['No minimums', 'Excellent research', 'Great customer service', 'Free DRIP'],
     cons: ['Complex fee structure for some services'],
     bestFor: 'All types of dividend investors',
-    promotions: 'Get $100 with qualifying deposit',
     lastUpdated: new Date().toISOString(),
   },
   {
@@ -80,7 +77,6 @@ const AFFILIATE_BROKERS: AffiliateBroker[] = [
     pros: ['Free automated investing', 'Fractional shares from $1', 'Portfolio line of credit'],
     cons: ['Limited research tools', 'One trading window per day'],
     bestFor: 'Hands-off dividend investors',
-    promotions: 'Get $30 when you fund your account',
     lastUpdated: new Date().toISOString(),
   },
   {
@@ -96,7 +92,6 @@ const AFFILIATE_BROKERS: AffiliateBroker[] = [
     pros: ['Social trading features', 'Wide asset selection', 'User-friendly interface'],
     cons: ['Higher spreads', 'Withdrawal fees'],
     bestFor: 'Beginners wanting to learn from others',
-    promotions: '$100 welcome bonus',
     lastUpdated: new Date().toISOString(),
   },
 ]

@@ -362,43 +362,6 @@ export const BROKER_AFFILIATES_EXPANDED: BrokerComparison[] = [
     },
   },
 
-  {
-    id: 'tdameritrade',
-    name: 'TD Ameritrade',
-    rating: 4.6,
-    reviewCount: 32000,
-    bestFor: 'Research & Education',
-    features: {
-      minDeposit: 0,
-      commissionFree: true,
-      fractionalShares: false,
-      dripSupport: true,
-      research: true,
-      education: true,
-    },
-    pros: [
-      'thinkorswim platform',
-      'Extensive educational resources',
-      'Excellent research tools',
-      'Paper trading available',
-      'Strong customer support',
-    ],
-    cons: [
-      'No fractional shares',
-      'Being merged with Schwab',
-      'Platform overkill for buy-and-hold',
-    ],
-    commission: {
-      type: 'CPA',
-      amount: 40,
-    },
-    affiliateLink: {
-      url: 'https://www.tdameritrade.com/',
-      trackingId: '',
-      featured: false,
-    },
-  },
-
   // Tier 4: Specialized Brokers
   {
     id: 'interactivebrokers',

@@ -26,8 +26,8 @@ export default function FidelityPage() {
             </p>
             <div className="flex justify-center gap-4 mb-8">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600">$100</div>
-                <div className="text-sm text-gray-600">Signup Bonus</div>
+                <div className="text-3xl font-bold text-blue-600">$0</div>
+                <div className="text-sm text-gray-600">Commissions</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-green-600">24/7</div>
@@ -116,7 +116,7 @@ export default function FidelityPage() {
               Fidelity manages over $12 trillion in assets. Trusted by professionals and beginners alike.
             </p>
             <Button size="lg" className="bg-blue-600 hover:bg-blue-700">
-              Open Fidelity Account - Get $100 Bonus →
+              Open Fidelity Account →
             </Button>
           </section>
         </div>

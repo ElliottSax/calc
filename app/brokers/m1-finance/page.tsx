@@ -9,7 +9,7 @@ import { CompactTestimonials } from '@/components/social-proof/Testimonials'
 
 export const metadata: Metadata = {
   title: 'M1 Finance Review 2026 - Best Broker for DRIP & Dividend Investing',
-  description: 'Complete M1 Finance review: automated portfolio management, free DRIP, fractional shares, and Pies for dividend investors. $150 bonus available.',
+  description: 'Complete M1 Finance review: automated portfolio management, free DRIP, fractional shares, and Pies for dividend investors.',
   keywords: ['m1 finance review', 'm1 finance dividend investing', 'best drip broker', 'automated investing']
 }
 
@@ -28,16 +28,12 @@ export default function M1FinancePage() {
             </p>
             <div className="flex justify-center gap-4 mb-8">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600">$150</div>
-                <div className="text-sm text-gray-600">Signup Bonus</div>
-              </div>
-              <div className="text-center">
                 <div className="text-3xl font-bold text-green-600">$0</div>
                 <div className="text-sm text-gray-600">Commissions</div>
               </div>
               <div className="text-center">
-                <div className="text-3xl font-bold text-purple-600">4.8★</div>
-                <div className="text-sm text-gray-600">User Rating</div>
+                <div className="text-3xl font-bold text-blue-600">Free</div>
+                <div className="text-sm text-gray-600">Automatic DRIP</div>
               </div>
             </div>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -280,10 +276,9 @@ export default function M1FinancePage() {
             <h2 className="text-3xl font-bold mb-4">Ready to Automate Your Dividend Investing?</h2>
             <p className="text-gray-600 dark:text-gray-300 mb-6 max-w-2xl mx-auto">
               Join 500,000+ investors using M1 Finance for automated portfolio management and free DRIP.
-              Get $150 bonus when you fund your account.
             </p>
             <Button size="lg" className="bg-blue-600 hover:bg-blue-700 text-lg px-12">
-              Open M1 Finance Account - Get $150 Bonus →
+              Open M1 Finance Account →
             </Button>
             <p className="text-sm text-gray-500 mt-4">No minimum deposit • Free DRIP • Cancel anytime</p>
           </section>
