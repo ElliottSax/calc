@@ -362,6 +362,19 @@ export const BROKER_AFFILIATES_EXPANDED: BrokerComparison[] = [
     },
   },
 
+  // TD Ameritrade was removed 2026-09-19. It is not a brokerage any more:
+  // Schwab acquired it and finished migrating the last client accounts in May
+  // 2024, so thinkorswim is now a Schwab platform and there is nothing here to
+  // open an account with. The entry listed it as a live recommendation with its
+  // own score, and its CTA pointed at https://www.tdameritrade.com/, which now
+  // just redirects to schwab.com/welcome-to-schwab (verified). The entry's own
+  // cons list said "Being merged with Schwab" — written while that was still
+  // future tense and never revisited. Charles Schwab is already in this list,
+  // so this was also a duplicate of a broker readers can actually use.
+  //
+  // Anything added back here needs checking against the broker's current
+  // status, not its status when the row was written.
+
   // Tier 4: Specialized Brokers
   {
     id: 'interactivebrokers',
