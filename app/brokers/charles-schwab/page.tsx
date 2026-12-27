@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge'
 
 export const metadata: Metadata = {
   title: 'Charles Schwab Review 2026 - Best for Comprehensive Services',
-  description: 'Charles Schwab review: full-service broker with banking, $0 commissions, excellent research, and local branches. $100 bonus available.',
+  description: 'Charles Schwab review: full-service broker with banking, $0 commissions, excellent research, and local branches.',
   keywords: ['charles schwab review', 'schwab dividend investing', 'full service broker']
 }
 

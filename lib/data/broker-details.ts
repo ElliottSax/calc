@@ -64,11 +64,6 @@ export const BROKER_DETAILS: Record<string, BrokerDetail> = {
     rating: 4.8,
     reviewCount: 8500,
     affiliateLink: 'https://www.m1finance.com',
-    currentPromo: {
-      title: 'Get up to $200 Bonus',
-      description: 'Deposit $1,000+ and get $75. Deposit $10,000+ and get $200.',
-      expiresAt: '2026-03-31'
-    },
     bestFor: ['Dividend investors', 'Long-term holders', 'Portfolio automation'],
     summary: 'M1 Finance is the best all-around platform for dividend investors. Their "Pie" system makes building and rebalancing a dividend portfolio effortless, and they offer free DRIP and fractional shares.',
     fees: {
@@ -310,10 +305,6 @@ export const BROKER_DETAILS: Record<string, BrokerDetail> = {
     rating: 4.5,
     reviewCount: 42000,
     affiliateLink: 'https://www.webull.com',
-    currentPromo: {
-      title: 'Get Free Stocks',
-      description: 'Deposit $100+ and get 6 free stocks (valued up to $3,000)',
-    },
     bestFor: ['Chart analysis', 'Advanced traders', 'Extended hours trading'],
     summary: 'Webull offers advanced charting and analysis tools for free. Great for dividend investors who also like technical analysis.',
     fees: {
@@ -337,7 +328,6 @@ export const BROKER_DETAILS: Record<string, BrokerDetail> = {
       'Extended hours trading (4am-8pm)',
       'Free DRIP and fractional shares',
       'No account fees',
-      'Good signup bonuses',
       'Desktop and mobile apps',
       'Options trading included'
     ],

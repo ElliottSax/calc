@@ -1,4 +1,4 @@
-import { Shield, Lock, Award, Star, CheckCircle2 } from 'lucide-react'
+import { Shield, Lock, Award, CheckCircle2 } from 'lucide-react'
 
 export function TrustBadges() {
   return (
@@ -16,11 +16,6 @@ export function TrustBadges() {
       <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
         <Award className="h-5 w-5 text-purple-600" />
         <span className="text-sm font-medium">Assumptions Shown</span>
-      </div>
-
-      <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">
-        <Star className="h-5 w-5 text-yellow-500" />
-        <span className="text-sm font-medium">4.8/5 Rating</span>
       </div>
 
       <div className="flex items-center gap-2 text-gray-600 dark:text-gray-400">

@@ -5,7 +5,7 @@ import { Badge } from '@/components/ui/badge'
 
 export const metadata: Metadata = {
   title: 'Wealthfront Review 2026 - Best Robo-Advisor for Passive Investors',
-  description: 'Wealthfront review: automated investing, tax-loss harvesting, and high-yield cash account. Perfect for hands-off investors. $200 bonus.',
+  description: 'Wealthfront review: automated investing, tax-loss harvesting, and high-yield cash account. Perfect for hands-off investors.',
   keywords: ['wealthfront review', 'robo advisor', 'automated investing']
 }
 
@@ -20,7 +20,7 @@ export default function WealthfrontPage() {
           <p className="text-xl text-gray-600 mb-6">
             Set it and forget it. Automated portfolio management with tax-loss harvesting and 5.00% APY cash account.
           </p>
-          <Button size="lg" className="bg-blue-600">Open Wealthfront Account - $200 Bonus →</Button>
+          <Button size="lg" className="bg-blue-600">Open Wealthfront Account →</Button>
         </div>
         <div className="prose dark:prose-invert max-w-none">
           <h2>Perfect for Hands-Off Investors</h2>

@@ -205,7 +205,7 @@ export function InlineSignup({
             {error && <p className="text-sm text-red-600 mt-2">{error}</p>}
 
             <p className="text-xs text-slate-500 dark:text-slate-400 mt-2">
-              Join 2,500+ dividend investors. Unsubscribe anytime.
+              Unsubscribe anytime.
             </p>
           </div>
         </div>

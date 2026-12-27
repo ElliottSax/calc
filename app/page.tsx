@@ -170,7 +170,7 @@ export default function Home() {
                     <svg className="w-6 h-6 text-green-600 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                     </svg>
-                    <span>Exclusive signup bonuses up to $200</span>
+                    <span>Fees and minimums in one table</span>
                   </li>
                 </ul>
                 <Link
@@ -207,10 +207,6 @@ export default function Home() {
                       <span className="font-semibold text-green-600">✓ Yes</span>
                     </div>
                     <div className="flex justify-between">
-                      <span className="text-slate-600 dark:text-slate-400">Signup Bonus:</span>
-                      <span className="font-semibold text-blue-600">$150</span>
-                    </div>
-                    <div className="flex justify-between">
                       <span className="text-slate-600 dark:text-slate-400">Best For:</span>
                       <span className="font-semibold text-xs">DRIP Investors</span>
                     </div>
@@ -238,7 +234,7 @@ export default function Home() {
               Get the Dividend Investor's Toolkit
             </h2>
             <p className="text-lg text-slate-600 dark:text-slate-400 mb-8 max-w-2xl mx-auto">
-              50-page comprehensive guide covering DRIP investing, dividend aristocrats, 3 ready-to-use portfolio strategies, and tax optimization. Downloaded by 47,000+ investors.
+              50-page comprehensive guide covering DRIP investing, dividend aristocrats, 3 ready-to-use portfolio strategies, and tax optimization.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link

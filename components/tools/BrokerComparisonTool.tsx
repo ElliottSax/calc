@@ -20,7 +20,6 @@ interface Broker {
   research: 'excellent' | 'good' | 'basic'
   support: string
   minDeposit: number
-  bonus: number
   bestFor: string[]
   pros: string[]
   cons: string[]
@@ -40,7 +39,6 @@ const brokers: Broker[] = [
     research: 'basic',
     support: 'Email only',
     minDeposit: 100,
-    bonus: 150,
     bestFor: ['DRIP Investors', 'Auto-Rebalancing', 'Portfolio Pies'],
     pros: ['Free DRIP', 'Auto-rebalancing', 'Intelligent portfolio management'],
     cons: ['Limited trading windows', 'No options', 'Basic research'],
@@ -58,7 +56,6 @@ const brokers: Broker[] = [
     research: 'excellent',
     support: '24/7 Phone',
     minDeposit: 0,
-    bonus: 100,
     bestFor: ['Research', '24/7 Support', 'All-Around Best'],
     pros: ['Best research tools', '24/7 support', 'Complete product suite'],
     cons: ['No auto-rebalancing', 'Interface feels dated'],
@@ -76,7 +73,6 @@ const brokers: Broker[] = [
     research: 'good',
     support: 'Email/Chat',
     minDeposit: 500,
-    bonus: 200,
     bestFor: ['Robo-Advisor', 'Tax-Loss Harvesting', 'Hands-Off'],
     pros: ['Automated management', 'Tax-loss harvesting', '5.00% cash account'],
     cons: ['0.25% management fee', '$500 minimum'],
@@ -94,7 +90,6 @@ const brokers: Broker[] = [
     research: 'excellent',
     support: '24/7 + Branches',
     minDeposit: 0,
-    bonus: 100,
     bestFor: ['Full-Service', 'Banking Integration', 'Local Branches'],
     pros: ['300+ branches', 'Integrated banking', 'Free robo-advisor'],
     cons: ['Complex platform for beginners'],
@@ -112,7 +107,6 @@ const brokers: Broker[] = [
     research: 'basic',
     support: 'Email only',
     minDeposit: 0,
-    bonus: 50,
     bestFor: ['Beginners', 'Mobile-First', 'Simple Interface'],
     pros: ['Easiest to use', '$0 minimum', 'Instant deposits'],
     cons: ['No DRIP', 'Limited research', 'Basic support'],
@@ -224,7 +218,7 @@ export function BrokerComparisonTool() {
               </div>
               <Button asChild size="lg" className="w-full">
                 <a href={recommendedBroker.link}>
-                  Open {recommendedBroker.name} Account - ${recommendedBroker.bonus} Bonus →
+                  Read the {recommendedBroker.name} review →
                 </a>
               </Button>
             </div>
@@ -260,12 +254,6 @@ export function BrokerComparisonTool() {
                   <td className="p-3 font-medium sticky left-0 bg-white dark:bg-gray-900">Commission</td>
                   {selectedBrokerData.map(broker => (
                     <td key={broker.id} className="p-3 text-center">{broker.commission}</td>
-                  ))}
-                </tr>
-                <tr className="border-b">
-                  <td className="p-3 font-medium sticky left-0 bg-white dark:bg-gray-900">Signup Bonus</td>
-                  {selectedBrokerData.map(broker => (
-                    <td key={broker.id} className="p-3 text-center text-green-600 font-bold">${broker.bonus}</td>
                   ))}
                 </tr>
                 <tr className="border-b">
