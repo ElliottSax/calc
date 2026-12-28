@@ -69,10 +69,10 @@ export function SocialProof() {
             className="text-center mb-16"
           >
             <h2 className="text-4xl md:text-5xl font-black mb-6">
-              Loved by <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">100,000+</span> Investors
+              Free calculators for <span className="bg-gradient-to-r from-blue-400 to-purple-400 bg-clip-text text-transparent">dividend</span> investors
             </h2>
             <p className="text-xl text-slate-300 max-w-2xl mx-auto">
-              Join thousands who've transformed their financial future with our calculator
+              Model reinvestment, yield and income in seconds. No signup needed.
             </p>
           </motion.div>
 
