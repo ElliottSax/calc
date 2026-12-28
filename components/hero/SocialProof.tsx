@@ -55,8 +55,8 @@ export function SocialProof() {
               <div className="flex items-center justify-center mb-2">
                 <Award className="w-8 h-8 text-purple-400" />
               </div>
-              <div className="text-3xl font-black mb-1">#1</div>
-              <div className="text-sm text-slate-400">Free Calculator</div>
+              <div className="text-3xl font-black mb-1">Free</div>
+              <div className="text-sm text-slate-400">No Account Needed</div>
             </div>
           </motion.div>
 

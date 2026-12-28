@@ -185,7 +185,6 @@ export const BROKER_AFFILIATES_EXPANDED: BrokerComparison[] = [
       'Advanced charting tools',
       'Extended hours trading',
       'Paper trading practice',
-      'Generous sign-up bonuses',
       'No commissions or fees',
     ],
     cons: [

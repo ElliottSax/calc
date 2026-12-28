@@ -10,7 +10,6 @@ import {
   DollarSign,
   BarChart3,
   Calculator,
-  Users,
   Award,
   PlayCircle,
   FileText,
@@ -103,21 +102,7 @@ export default function LearnPage() {
           </section>
 
           {/* Stats Section */}
-          <section className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-16">
-            <div className="text-center">
-              <div className="bg-green-100 p-3 rounded-full w-fit mx-auto mb-3">
-                <Users className="h-6 w-6 text-green-600" />
-              </div>
-              <div className="text-2xl font-bold">25,000+</div>
-              <div className="text-sm text-gray-600">Students</div>
-            </div>
-            <div className="text-center">
-              <div className="bg-blue-100 p-3 rounded-full w-fit mx-auto mb-3">
-                <BookOpen className="h-6 w-6 text-blue-600" />
-              </div>
-              <div className="text-2xl font-bold">50+</div>
-              <div className="text-sm text-gray-600">Lessons</div>
-            </div>
+          <section className="grid grid-cols-2 gap-6 mb-16">
             <div className="text-center">
               <div className="bg-purple-100 p-3 rounded-full w-fit mx-auto mb-3">
                 <Award className="h-6 w-6 text-purple-600" />
@@ -284,10 +269,6 @@ function CourseCard({ course }: { course: Course }) {
             <Badge variant="outline">
               {course.level}
             </Badge>
-            <div className="flex items-center text-sm text-gray-500">
-              <Users className="h-4 w-4 mr-1" />
-              {course.students.toLocaleString()}
-            </div>
           </div>
         </CardContent>
       </Card>
