@@ -2,11 +2,10 @@
 
 import React, { useState, useEffect } from 'react'
 import Link from 'next/link'
-import { usePathname } from 'next/navigation'
 import { Button } from '@/components/ui/button'
 import {
   TrendingUp, Menu, X, Calculator, BookOpen, BarChart3, Users,
-  TrendingDown, Home, FileText, Zap, Shield, ChevronDown,
+  Home, FileText, Zap, Shield, ChevronDown,
   PieChart, Target, Award, Newspaper, Download, Search, Sun, Moon
 } from 'lucide-react'
 import {
@@ -83,7 +82,6 @@ export function Navigation() {
   const [isOpen, setIsOpen] = useState(false)
   const [scrolled, setScrolled] = useState(false)
   const [isDark, setIsDark] = useState(false)
-  const pathname = usePathname()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -310,45 +308,6 @@ export function Navigation() {
           </div>
         )}
       </header>
-
-      {/* Market Ticker (Optional) */}
-      {pathname === '/' && (
-        <div className="bg-slate-50 dark:bg-slate-800/50 py-2 border-b">
-          <div className="container mx-auto px-4">
-            <div className="flex items-center gap-6 text-sm overflow-x-auto">
-              <span className="font-semibold text-slate-700 dark:text-slate-300">Markets:</span>
-              <div className="flex items-center gap-2">
-                <span className="text-slate-600">S&P 500</span>
-                <span className="text-green-600 flex items-center gap-1">
-                  <TrendingUp className="w-3 h-3" />
-                  +0.78%
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <span className="text-slate-600">DOW</span>
-                <span className="text-green-600 flex items-center gap-1">
-                  <TrendingUp className="w-3 h-3" />
-                  +0.48%
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <span className="text-slate-600">NASDAQ</span>
-                <span className="text-red-600 flex items-center gap-1">
-                  <TrendingDown className="w-3 h-3" />
-                  -0.44%
-                </span>
-              </div>
-              <div className="flex items-center gap-2">
-                <span className="text-slate-600">VIX</span>
-                <span className="text-red-600 flex items-center gap-1">
-                  <TrendingDown className="w-3 h-3" />
-                  -5.82%
-                </span>
-              </div>
-            </div>
-          </div>
-        </div>
-      )}
     </>
   )
 }
