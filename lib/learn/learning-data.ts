@@ -23,7 +23,6 @@ export interface Course {
   level: 'Beginner' | 'Intermediate' | 'Advanced'
   duration: string
   type: 'video' | 'article'
-  students: number
   featured: boolean
   pathId: string
   order: number
@@ -160,7 +159,6 @@ Use our [DRIP Calculator](/) to see how reinvesting dividends can accelerate you
     level: 'Beginner',
     duration: '15 min',
     type: 'article',
-    students: 15420,
     featured: true,
     pathId: 'beginner-fundamentals',
     order: 1,
@@ -271,7 +269,6 @@ Explore individual Aristocrats with our [Stock Analysis Tool](/stocks) or model 
     level: 'Intermediate',
     duration: '12 min',
     type: 'article',
-    students: 8750,
     featured: true,
     pathId: 'growth-strategies',
     order: 3,
@@ -398,7 +395,6 @@ Model your DRIP potential with our [DRIP Calculator](/) and see how reinvesting 
     level: 'Intermediate',
     duration: '18 min',
     type: 'article',
-    students: 12330,
     featured: true,
     pathId: 'growth-strategies',
     order: 5,

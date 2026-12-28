@@ -27,35 +27,27 @@ export interface Experiment {
  * Active A/B tests for conversion optimization
  */
 export const ACTIVE_EXPERIMENTS: Record<string, Experiment> = {
+  // Two variants were removed: 'Claim Your Bonus' (there is no confirmed bonus)
+  // and 'Join 50K+ Dividend Investors' (there is no such user count).
   brokerCTA: {
-    id: 'broker-cta-v1',
+    id: 'broker-cta-v2',
     name: 'Broker CTA Copy Test',
     description: 'Test different call-to-action button text for broker signups',
     variants: [
       {
         id: 'control',
         text: 'Open Account',
-        weight: 0.2,
+        weight: 1 / 3,
       },
       {
         id: 'urgency',
         text: 'Start Earning Dividends Today',
-        weight: 0.2,
-      },
-      {
-        id: 'bonus',
-        text: 'Claim Your Bonus',
-        weight: 0.2,
-      },
-      {
-        id: 'social',
-        text: 'Join 50K+ Dividend Investors',
-        weight: 0.2,
+        weight: 1 / 3,
       },
       {
         id: 'value',
         text: 'Build Your Dividend Portfolio',
-        weight: 0.2,
+        weight: 1 / 3,
       },
     ],
     metric: 'click_through_rate',
@@ -89,46 +81,8 @@ export const ACTIVE_EXPERIMENTS: Record<string, Experiment> = {
     active: true,
   },
 
-  urgencyElements: {
-    id: 'urgency-v1',
-    name: 'Urgency Element Test',
-    description: 'Test impact of urgency/scarcity elements on conversions',
-    variants: [
-      {
-        id: 'control',
-        showTimer: false,
-        showScarcity: false,
-        showBonus: false,
-        weight: 0.25,
-      },
-      {
-        id: 'timer-only',
-        showTimer: true,
-        showScarcity: false,
-        showBonus: false,
-        timerText: 'Limited time: $75 bonus expires in',
-        weight: 0.25,
-      },
-      {
-        id: 'scarcity-only',
-        showTimer: false,
-        showScarcity: true,
-        showBonus: false,
-        scarcityText: 'Only 3 spots left at this bonus level',
-        weight: 0.25,
-      },
-      {
-        id: 'combined',
-        showTimer: true,
-        showScarcity: true,
-        showBonus: true,
-        weight: 0.25,
-      },
-    ],
-    metric: 'signup_rate',
-    startDate: new Date('2026-02-01'),
-    active: true,
-  },
+  // The "urgencyElements" experiment was removed: its bonus countdown and
+  // "Only 3 spots left" text were untrue. Nothing used it.
 
   brokerOrdering: {
     id: 'broker-order-v1',

@@ -174,7 +174,7 @@ export default function RetirementIncomePage() {
               Ready to Build Your Dividend Portfolio?
             </h2>
             <p className="text-slate-600 dark:text-slate-400">
-              Compare the top brokers for dividend investing, featuring low fees, robust DRIP programs, and account bonuses.
+              Compare the top brokers for dividend investing, featuring low fees and robust DRIP programs.
             </p>
           </div>
           <BrokerComparisonTable />

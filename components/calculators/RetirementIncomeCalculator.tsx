@@ -260,7 +260,7 @@ export function RetirementIncomeCalculator() {
                 See Best Brokers for Dividend Investing
               </Button>
               <p className="text-xs text-slate-500 dark:text-slate-400 mt-4">
-                Compare fees, features, and bonuses
+                Compare fees and features
               </p>
             </div>
           </Card>
